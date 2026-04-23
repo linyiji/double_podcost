@@ -1,0 +1,20 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-04-23T03:07:55Z	no_git	web3ai-dual-podcast	-	82	baseline	-	结构清晰且references完整；短板是边界条件、检查点和验收规则不足	dry_run
+2026-04-23T03:07:55Z	no_git	web3ai-dual-podcast	82	89	keep	边界条件/检查点/指令具体性	新增test-prompts、输入处理、检查点和输出验收；提升复杂请求下的可执行性	dry_run
+2026-04-23T03:53:14Z	no_git	web3ai-dual-podcast	89	92	keep	实测表现/meme微结构	新增meme-coin-analysis reference、meme专用测试prompt和触发规则；修复三天万倍输出泛化成风险教育的问题	dry_run
+2026-04-23T03:57:49Z	no_git	web3ai-dual-podcast	92	95	keep	最新材料识别/数据源覆盖	新增用户新闻片段优先规则、meme新闻处理、中文行业媒体与原始X/链上数据源；修复忽略律动小工以太坊meme季最新消息的问题	dry_run
+2026-04-23T04:03:49Z	no_git	web3ai-dual-podcast	95	97	keep	样本分层/链上核验/反向压力	新增Ethereum meme季样本分层、强制链上核验段、A角色反向质疑规则；修复稿件只顺着媒体叙事讲的问题	dry_run
+2026-04-23T04:07:16Z	no_git	web3ai-dual-podcast	97	98	keep	12分钟密度/多源约束	新增12分钟结构、4类来源最低要求、来源不足时输出大纲与待补数据清单；修复单一文章不足以支撑12分钟定稿的问题	dry_run
+2026-04-23T04:12:42Z	no_git	web3ai-dual-podcast	98	99	keep	交付形态/缺失数据前置	新增可播出分析稿、研究员备稿、完整定稿三种交付状态；要求链上关键数据缺失必须在2-4分钟内前置声明	dry_run
+2026-04-23T04:16:16Z	no_git	web3ai-dual-podcast	99	99	keep	多版本选择/迭代效率	新增versioning reference、复杂稿件双版本选择逻辑、测试prompt；提升用户选择方向后的迭代效率	dry_run
+2026-04-23T04:20:22Z	no_git	web3ai-dual-podcast	99	99	keep	B-first/自动查询责任	明确高不确定主题默认先研究员备稿和公开数据自动查询，再生成可播出稿；修复把可公开查询的数据直接留给用户的问题	dry_run
+2026-04-23T04:31:00Z	no_git	web3ai-dual-podcast	99	100	keep	B块研究员框架/强制查询执行	新增researcher-b-brief引用文件；把B块升级为Web3项目研究员备稿，强制查询计划、查询日志、证据分级、项目/代币研究表和交付状态；修复B块只有原则没有执行格式的问题	dry_run
+2026-04-23T04:45:00Z	no_git	web3ai-dual-podcast	100	100	keep	市场数据适配器/缺口闭环	新增market-data-adapter模块；将主合约、主池LP、前10/20集中度、早期钱包、扩散样本合约成交和OKX/Binance承接映射到具体数据源与API查询计划；明确CEX API不能替代DEX和链上核验	dry_run
+2026-04-23T05:02:00Z	no_git	web3ai-dual-podcast	88	94	keep	A稿张力/数据边界/利益方对照	根据达尔文评估补充A稿规则：第2-3分钟前置数据边界，A至少4次反向质疑，meme暴涨稿强制加入利益方拆解和Ethereum vs Solana/Base对照	dry_run
+2026-04-23T05:12:00Z	no_git	web3ai-dual-podcast	94	97	keep	后台数据源/前台内容隔离	修复A稿把OKX/Binance/API能力边界当节目内容的问题；新增A稿转写规则：API只用于B块后台查询，A稿只输出市场判断和结论边界，禁止提示词残留	dry_run
+2026-04-23T05:24:00Z	no_git	web3ai-dual-podcast	97	99	keep	A/B职务边界/防prompt互用	新增a-b-boundary模块；明确B是后台研究员备稿，A是前台可播出节目稿；禁止B套用双人对话、A复制查询日志/API/缺口闭环表；新增测试防止A/B prompt互相污染	dry_run
+2026-04-23T05:38:00Z	no_git	web3ai-dual-podcast	92	98	keep	通用Web3叙事框架/跨主题迁移	新增web3-narrative-framework模块；将事件层、边界层、利益方动作层、机制层、指标层升级为所有Web3主题的通用结构，避免优化只服务meme单题；新增测试覆盖稳定币/宏观/AIxCrypto/项目研究的叙事迁移	dry_run
+2026-04-23T05:48:00Z	no_git	web3ai-dual-podcast	96	98	keep	A稿精修规则沉淀	按达尔文对A稿的评估只优化skill规则：边界必须具体到能确认/不能确认/不能下的结论；非基本面判断必须给对照指标；观察指标按优先级排序；正文保留可切片金句	dry_run
+2026-04-23T05:56:00Z	no_git	web3ai-dual-podcast	98	99	keep	A/B对话骨架优先级	保留边界精确、指标排序、切片金句等最新优化，同时恢复A稿对话优先级；明确五层框架只能作为内容素材嵌入A/B轮次，禁止报告式小标题和B连续长段	dry_run
+2026-04-23T06:05:00Z	no_git	web3ai-dual-podcast	82	94	keep	清单式口播/书面化修正	将“第一优先/第二优先”“能确认三件事/不能确认三件事”等列为A稿禁用表达；保留边界和指标规则但强制口语化转写为A/B自然追问，修复口播像报告的问题	dry_run
+2026-04-23T06:13:00Z	no_git	web3ai-dual-podcast	94	97	keep	A/B职责再校准/残留模板清理	再次明确B是后台研究员、A是前台口播；清理“目前能确定三件事”等残留模板，统一改成自然追问和短句回应，降低B稿结构污染A稿的风险	dry_run

@@ -1,0 +1,23 @@
+{
+  "name": "darwin-web3ai-pack",
+  "version": "2026.04.23",
+  "created_at": "2026-04-23",
+  "skills": [
+    {
+      "name": "darwin-skill",
+      "path": "skills/darwin-skill",
+      "entry": "skills/darwin-skill/SKILL.md",
+      "purpose": "Autonomous skill evaluation, optimization, validation, and result packaging.",
+      "requires_git_for_full_workflow": true
+    },
+    {
+      "name": "web3ai-dual-podcast",
+      "path": "skills/web3ai-dual-podcast",
+      "entry": "skills/web3ai-dual-podcast/SKILL.md",
+      "purpose": "Chinese Web3/AI/Crypto two-person podcast planning, research, scripting, and packaging.",
+      "requires_git_for_full_workflow": false
+    }
+  ],
+  "install_target": ".agents/skills",
+  "copy_mode": "copy each directory under skills/ into the target project's .agents/skills directory"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "darwin-web3ai-pack",
+  "version": "0.1.0",
+  "description": "Reusable Darwin + Web3AI Codex skill pack with a CLI installer.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "manifest.json",
+  "bin": {
+    "darwin-web3ai-pack": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "LICENSE",
+    "manifest.json",
+    "skills",
+    "README.md"
+  ],
+  "keywords": [
+    "codex",
+    "skills",
+    "darwin",
+    "web3ai",
+    "podcast"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  }
+}
